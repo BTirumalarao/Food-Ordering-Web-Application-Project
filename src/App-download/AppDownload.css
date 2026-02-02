@@ -1,0 +1,60 @@
+.appdownloadpage{
+    height: 80vh;
+}
+.title{
+    font-size: 30px;
+    font-family: 1000;
+    color: black;
+   text-align: center;
+    margin-top: 130px;
+}
+.appdownloadimage{
+    display: flex;
+   gap: 60px;
+   margin-left: 400px;
+}
+/* Mobile */
+@media (max-width: 576px) {
+    .appdownloadpage {
+      height: auto;
+      padding: 30px 15px;
+    }
+    .title {
+      font-size: 20px;
+      margin-top: 40px;
+      padding: 0 10px;
+    }
+    .appdownloadimage {
+      flex-direction: column;
+      align-items: center;
+      margin-left: 0;
+      gap: 20px;
+    }
+    .appdownloadimage img {
+      width: 200px !important;
+      height: auto;
+      margin-top: 0 !important;
+    }
+  }
+  /* Tablet */
+@media (min-width: 577px) and (max-width: 992px) {
+    .appdownloadpage {
+      height: auto;
+      padding: 40px;
+    }
+    .title {
+      font-size: 24px;
+      margin-top: 60px;
+    }
+    .appdownloadimage {
+      justify-content: center;
+      margin-left: 0;
+      gap: 40px;
+    }
+    .appdownloadimage img {
+      width: 220px;
+      height: auto;
+      margin-top: 40px;
+    }
+  }
+  

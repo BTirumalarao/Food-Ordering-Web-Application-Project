@@ -1,0 +1,57 @@
+.DisplayFooditems1,.DisplayFooditems2,.DisplayFooditems3,.DisplayFooditems4,
+.DisplayFooditems5,.DisplayFooditems6,.DisplayFooditems7,.DisplayFooditems8{
+    display: flex;
+    margin-left: 50px;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+  #card3img{
+    height: 190px;
+  }
+  .btn1{
+    margin-left: 100px;
+  }
+  .card2img{
+    height: 190px;
+  }
+  .rollcard1img,.rollcard2img,.rollcard3img,.rollcard4img{
+    height: 190px;
+  }
+  .desertcard1img,.desertcard2img,.desertcard3img,.desertcard4img{
+    height: 190px;
+  }
+  .sandwichcard1img,.sandwichcard2img,.sandwichcard3img,.sandwichcard4img{
+    height: 190px;
+  }
+  .cakecard1img,.cakecard2img,.cakecard3img,.cakecard4img{
+    height: 190px;
+  }
+  .vegcard1img,.vegcard2img,.vegcard3img,.vegcard4img{
+    height: 190px;
+  }
+  .pastacard1img,.pastacard2img,.pastacard3img,.pastacard4img{
+    height: 190px;
+  }
+  .noodlecard1img,.noodlecard2img,.noodlecard3img,.noodlecard4img{
+    height: 190px;
+  }
+  /*  MOBILE */
+@media (max-width: 576px) {
+  .card1,.card2,.card3,.card4,.card5,.card6,.card7,.card8,.card9,.card10,.card11,.card12,.card13,.card14,.card15,.card16,
+  .card17,.card18,.card19,.card20,.card21,.card22,.card23,.card24,.card25,.card26,.card27,.card28,.card29,.card30,.card31,.card32{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  .DisplayFooditems1,.DisplayFooditems2,.DisplayFooditems3,.DisplayFooditems4,
+  .DisplayFooditems5,.DisplayFooditems6,.DisplayFooditems7,.DisplayFooditems8{
+    margin-top: 0px;
+  }
+  .btn1 {
+    margin-left: 80px;
+    width: 30%;
+    font-size: 14px;
+  }
+}

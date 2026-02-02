@@ -1,0 +1,120 @@
+.cartpage{
+    padding-top: 70px;
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    height: 150vh;
+    background-color: #00000090;
+}
+.cartcontainer{
+    width: 100%;
+    height: 100%;
+    background-color: antiquewhite;
+}
+#p{
+   margin-left: 450px;
+    font-weight: 600;
+    font-size: 20px;
+    color: red;
+    padding-top:30px ;
+    padding-bottom: 10px;
+}
+#p-1{
+    text-align: center;
+    font-weight: 500;
+    font-size: 30px;
+    border-top: 3px solid tomato ;
+}
+#leftarrow{
+    width: 40px;
+    height: 40px;
+    margin-left: 80px;
+    margin-top: 30px;
+}
+.arrow_title{
+    display: flex;
+}
+.list-group{
+    border: 5px solid tomato;
+    margin-left: 150px;
+    margin-right: 150px;
+    background-color: azure;
+    padding-top: 30px;
+}
+#span{
+    margin-left: 80px;
+}
+#cartlooimg{
+    width: 80px;
+    border-radius: 10px;
+    border: 3px solid tomato;
+}
+ @media (max-width: 576px) {
+    .cartpage {
+      position: relative;
+      height: auto;
+      padding-top: 40px;
+    }  
+    .cartcontainer {
+      height: auto;
+      padding-bottom: 40px;
+    }  
+    .arrow_title {
+      justify-content: center;
+      align-items: center;
+    }
+    #leftarrow {
+      margin-left: 0;
+      margin-top: 0;
+    }
+    #p {
+      margin-left: 0;
+      text-align: center;
+    }
+    .list-group {
+      margin-left: 10px;
+      margin-right: 10px;
+      padding-top: 20px;
+    }
+    .list-group-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    #cartlooimg {
+      width: 60px;
+    }
+    #span {
+      margin-left: 0;
+      font-size: 14px;
+    }
+    #p-1 {
+      font-size: 22px;
+    }
+  }
+   @media (min-width: 577px) and (max-width: 992px) {
+    .cartpage {
+      position: relative;
+      height: auto;
+      padding-top: 60px;
+    }
+    #leftarrow {
+      margin-left: 30px;
+    }
+    #p {
+      margin-left: 40px;
+    }
+    .list-group {
+      margin-left: 40px;
+      margin-right: 40px;
+    }
+    #span {
+      margin-left: 40px;
+    }
+    #cartlooimg {
+      width: 70px;
+    }
+    #p-1 {
+      font-size: 26px;
+    }
+  }

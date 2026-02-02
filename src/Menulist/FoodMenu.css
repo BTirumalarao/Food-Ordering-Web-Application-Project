@@ -1,0 +1,83 @@
+.cards{
+    display: flex;
+    margin-left: 50px;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    flex-wrap: wrap;
+  }
+  .btn1{
+    margin-left: 100px;
+  }
+  .card2img{
+    height: 190px;
+  }
+  .saladcard1img,.saladcard2img,.saladcard3img,.saladcard4img,.saladcard5img,.saladcard6img,.saladcard7img,.saladcard8img{
+    height: 190px;
+  }
+  .rollcard1img,.rollcard2img,.rollcard3img,.rollcard4img,.rollcard5img,.rollcard6img,.rollcard7img,.rollcard8img{
+    height: 190px;
+  }
+  .desertcard1img,.desertcard2img,.desertcard3img,.desertcard4img,.desertcard5img,.desertcard6img,.desertcard7img,.desertcard8img{
+    height: 190px;
+  }
+  .sandwichcard1img,.sandwichcard2img,.sandwichcard3img,.sandwichcard4img,.sandwichcard5img,.sandwichcard6img,.sandwichcard7img,.sandwichcard8img{
+    height: 190px;
+  }
+  .cakecard1img,.cakecard2img,.cakecard3img,.cakecard4img,.cakecard5img,.cakecard6img,.cakecard7img,.cakecard8img{
+    height: 190px;
+  }
+  .vegcard1img,.vegcard2img,.vegcard3img,.vegcard4img,.vegcard5img,.vegcard6img,.vegcard7img,.vegcard8img{
+    height: 190px;
+  }
+  .pastacard1img,.pastacard2img,.pastacard3img,.pastacard4img,.pastacard5img,.pastacard6img,.pastacard7img,.pastacard8img{
+    height: 190px;
+  }
+  .noodlecard1img,.noodlecard2img,.noodlecard3img,.noodlecard4img,.noodlecard5img,.noodlecard6img,.noodlecard7img,.noodlecard8img{
+    height: 190px;
+  }
+  .card5,.card6,.card7,.card8{
+    margin-top: 50px;
+  }
+  
+  /* moble */
+  @media (max-width: 576px) {
+    .cards {
+      margin-left: 0;
+      justify-content: center;
+      gap: 20px;
+    }
+    .card1, .card2, .card3, .card4,.card5, .card6, .card7, .card8 {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+    .cards .card {
+      width: 100%;
+    }
+    .btn1 {
+      margin-left: 0;
+      width: 30%;
+    }
+    .saladcard1img, .saladcard2img, .saladcard3img,.saladcard4img, .saladcard5img, .saladcard6img,.saladcard7img, .saladcard8img {
+      height: 160px;
+    }
+  }
+  @media (min-width: 577px) and (max-width: 992px) {
+    .cards {
+      margin-left: 0;
+      justify-content: space-evenly;
+      gap: 25px;
+    }
+    .card1, .card2, .card3, .card4,.card5, .card6, .card7, .card8 {
+      width: 45%;
+      display: flex;
+      justify-content: center;
+    }
+    .btn1 {
+      margin-left: 0;
+      width: 50%;
+    }
+    .saladcard1img, .saladcard2img, .saladcard3img,.saladcard4img, .saladcard5img, .saladcard6img,.saladcard7img, .saladcard8img {
+      height: 180px;
+    }
+  }

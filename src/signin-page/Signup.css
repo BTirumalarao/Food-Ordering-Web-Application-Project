@@ -1,0 +1,95 @@
+.signup{
+    padding-top: 70px;
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background-color: #00000090;    
+}
+.signuppage{
+    text-align: center;
+    border: 1px solid black;
+    margin-left: 800px;
+    margin-right: 200px;
+    padding-bottom: 50px;
+    background-color: white;  
+    border-radius: 30px;  
+    border: none;
+}
+#deletearrow{
+    width: 50px;
+   margin-left: 280px;
+   margin-top: 20px;
+}
+.input{
+    height: 10px;
+    width: 280px;
+    padding: 30px;
+}
+#btn{
+    height: 55px;
+    width: 280px;
+    margin-top: 50px;
+    font-weight: 600;
+    color: white;
+    background-color: orange;
+    border: none;
+}
+#btn:hover{
+    background-color: rgb(126, 137, 137);
+    color: red;
+}
+/* Mobile  */
+@media (max-width: 576px) {
+    .signup {
+      position: relative;
+      padding-top: 40px;
+      height: auto;
+    }
+    .signuppage {
+      margin-left: 0;
+      margin-right: 0;
+      width: 90%;
+      margin: auto;
+      padding: 30px 20px;
+      border-radius: 20px;
+    }
+    #deletearrow {
+      margin-left: 0;
+      display: block;
+      margin: 0 auto 20px;
+    }
+    .input {
+      width: 100%;
+    }
+    #btn {
+      width: 100%;
+      margin-top: 30px;
+    }
+  }
+  
+/* Tablet */
+@media (min-width: 577px) and (max-width: 992px) {
+    .signup {
+      position: relative;
+      padding-top: 60px;
+    }
+    .signuppage {
+      margin-left: auto;
+      margin-right: auto;
+      width: 60%;
+      padding: 40px;
+    }
+    #deletearrow {
+      margin-left: 0;
+      display: block;
+      margin: 0 auto 20px;
+    }
+    .input {
+      width: 100%;
+    }
+    #btn {
+      width: 100%;
+    }
+  }
+  
